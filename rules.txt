@@ -1,5 +1,7 @@
-1
+2
 # Uploading
+- Only upload exocraft made from Corvette parts from No Man's Sky.
+- 3D models that you load into the app (GLB, FBX, OBJ, STL and so on) are not allowed. The app and the server refuse them.
 - Only upload exocraft made from a Corvette that you built yourself.
 - Do not upload builds from other people. A small change to someone else's build does not make it yours.
 - Use your own builder name. Do not pretend to be someone else.
