@@ -1,10 +1,10 @@
-3
+4
 # Uploading
 - Only upload exocraft made from parts from No Man's Sky.
 - 3D models that you load into the app (GLB, FBX, OBJ, STL and so on) are not allowed. The app and the server refuse them.
 - Only upload exocraft made from a Corvette or other build that you made yourself.
 - Do not upload builds from other people. A small change to someone else's build does not make it yours.
-- Use your own builder name. Do not pretend to be someone else.
+- You need to log in with Discord and be a member of our Discord server to upload. Your Discord name is shown with your upload. Do not pretend to be someone else.
 - No offensive, hateful or sexual names, texts, builds or pictures.
 - No spam and no double uploads.
 - You can add up to 3 pictures. Only use your own pictures or screenshots of this exocraft. No pictures of real people and no pictures made by others.
@@ -24,10 +24,11 @@
 - If you break these rules, you can be blocked from uploading, for 24 hours or for good.
 
 # Your data
-- These things are public on GitHub: the name, your builder name, the description, the pictures, the type of exocraft, the number of parts, the upload date and the number of downloads. Do not put personal information in them.
+- These things are public on GitHub: the name, your Discord name, the description, the pictures, the type of exocraft, the number of parts, the upload date and the number of downloads. Do not put personal information in them.
 - The build itself is not public on GitHub. People get it by opening it in the app.
 - To stop abuse, the server stores a scrambled code made from your IP address with each upload. For downloads it keeps such a code for a few days. The IP address itself is not saved by the library. The app also makes a random code for your installation. The server only stores a scrambled version of it with each upload. It is used to stop abuse.
-- You can remove your own uploads in the app, on the computer you uploaded them from. GitHub keeps an older version of public files in its history.
+- When you log in, the server stores your Discord ID and your Discord name with your uploads. It does not see your Discord password, email address or messages. You stay logged in for up to 30 days, or until you log out.
+- You can remove your own uploads in the app, on every computer where you log in with the same Discord account. GitHub keeps an older version of public files in its history.
 - The app contacts GitHub to look for updates, to load these rules and to show the library.
 - Your data is not sold.
 
