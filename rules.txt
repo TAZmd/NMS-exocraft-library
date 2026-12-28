@@ -1,0 +1,34 @@
+1
+# Uploading
+- Only upload exocraft made from a Corvette that you built yourself.
+- Do not upload builds from other people. A small change to someone else's build does not make it yours.
+- Use your own builder name. Do not pretend to be someone else.
+- No offensive, hateful or sexual names, texts, builds or pictures.
+- No spam and no double uploads.
+- An upload holds the list of Corvette parts, your settings and a picture. It does not hold files from No Man's Sky.
+- By uploading you confirm that the build is yours. You also allow it to be stored, shown and downloaded for free in the Exocraft library.
+
+# Downloading
+- The builder stays the owner of the design. You download it for personal use only.
+- You may change a download for yourself.
+- Do not upload, share or sell someone else's design, also not after changing it.
+- You need your own copy of No Man's Sky. The app makes the mod on your computer from your own game.
+- Using mods is at your own risk.
+
+# Checking and blocking
+- Every upload is checked before it appears in the library.
+- An upload can be refused or removed at any time.
+- If you break these rules, you can be blocked from uploading.
+
+# Your data
+- These things are public on GitHub: the name, your builder name, the description, the picture, the type of exocraft, the number of parts, the upload date and the number of downloads. Do not put personal information in them.
+- The build itself is not public on GitHub. People get it by opening it in the app.
+- To stop abuse, the server stores a scrambled code made from your IP address with each upload. For downloads it keeps such a code for a few days. The IP address itself is not saved by the library.
+- You can remove your own uploads in the app, on the computer you uploaded them from. GitHub keeps an older version of public files in its history.
+- The app contacts GitHub to look for updates, to load these rules and to show the library.
+- Your data is not sold.
+
+# Questions
+- Do you see your own build here without your permission, or do you have a question about your data? Contact TAZmd on Discord: https://discord.com/invite/2UzqdaRxvv
+
+NMS Corvette to Exocraft and the Exocraft library are free and made by a fan. They are not made, supported or approved by Hello Games. No Man's Sky belongs to Hello Games.
