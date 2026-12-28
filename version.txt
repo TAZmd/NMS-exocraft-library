@@ -1,4 +1,0 @@
-1.8
-First version
-- Turn your Corvette into an exocraft mod.
-- Share your exocraft in the Exocraft library.
