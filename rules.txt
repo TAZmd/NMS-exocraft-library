@@ -1,4 +1,4 @@
-5
+6
 # Uploading
 - Only upload exocraft made from parts from No Man's Sky.
 - 3D models that you load into the app (GLB, FBX, OBJ, STL and so on) are not allowed. The app and the server refuse them.
@@ -34,7 +34,7 @@
 - The build itself is not public on GitHub. People get it by opening it in the app.
 - To stop abuse, the server stores a scrambled code made from your IP address with each upload. For downloads it keeps such a code for a few days. The IP address itself is not saved by the library. The app also makes a random code for your installation. The server only stores a scrambled version of it with each upload. It is used to stop abuse.
 - When you log in, the server stores your Discord ID and your Discord name with your uploads. It also stores your comments, and which exocraft you downloaded while logged in. Comments and your Discord name are shown to everyone who uses the library. It does not see your Discord password, email address or messages. You stay logged in for up to 30 days, or until you log out.
-- You can remove your own uploads in the app, on every computer where you log in with the same Discord account. GitHub keeps an older version of public files in its history.
+- You can remove your own uploads in the app, on every computer where you log in with the same Discord account. A removed upload disappears from the library at once. The server keeps it for 3 more days so it can be checked. After that the build, the pictures and the comments are deleted from the server. GitHub keeps an older version of public files in its history.
 - The app contacts GitHub to look for updates, to load these rules and to show the library.
 - Your data is not sold.
 
