@@ -1,0 +1,6 @@
+{
+  "version": "1.21",
+  "url": "https://raw.githubusercontent.com/TAZmd/NMS-exocraft-library/main/NMS_Corvette_to_Exocraft_1.21.zip",
+  "sha256": "ebb5f28f727ee4592a694042d853e82fbeaf6ccae5dda1a5fe4498f8652f3d9b",
+  "notes": "- Edit your uploads: name, description, pictures and the build itself.\n- Wheels, tracks and walking legs of every exocraft, on every exocraft.\n- Undo and redo, with buttons and Ctrl+Z.\n- Refresh button in the library.\n- Better protection against abuse of the library."
+}
