@@ -1,6 +1,6 @@
 {
-  "version": "1.23",
-  "url": "https://raw.githubusercontent.com/TAZmd/NMS-exocraft-library/main/NMS_Corvette_to_Exocraft_1.23.zip",
-  "sha256": "daaa507ae41359e337f715103c3e7224b520c3a680ecfa7dc0af8417c5510a89",
-  "notes": "- Cleaner Windows file, to prevent false virus warnings.\n- Edit your uploads: name, description, pictures and the build itself.\n- Wheels, tracks and walking legs of every exocraft, on every exocraft.\n- Undo and redo, with buttons and Ctrl+Z.\n- Refresh button in the library, and better protection against abuse."
+  "version": "1.24",
+  "url": "https://github.com/TAZmd/NMS-exocraft-library/releases/download/v1.24/NMS_Corvette_to_Exocraft_1.24.zip",
+  "sha256": "e63c54f6691369d7e775d7445fc356588fd6bba78965bb977b22790674d6ce9e",
+  "notes": "- Fixed: the height of a wheel now moves only that wheel, the same way in the game.\n- More wheels from your own model: up to 12 extra, and they roll too.\n- Turn and tilt every wheel on three axes.\n- Wheels from the game now also go on the extra axles, and you can copy them."
 }
